@@ -10,13 +10,26 @@ is based on the one used in the Microsoft Security Compliance Toolkit 1.0
 (https://www.microsoft.com/en-us/download/details.aspx?id=55319).
 
 .EXAMPLE
-.\Export-GroupPolicy.ps1 31b2f340-016d-11d2-945f-00c04fb984f9
+.\Export-GroupPolicy.ps1 -GroupPolicyId 31b2f340-016d-11d2-945f-00c04fb984f9
+
+Domain  DisplayName
+------  -----------
+CONTOSO Default Domain Policy
 
 .EXAMPLE
 .\Export-GroupPolicy.ps1 'Default Domain Policy'
 
+Domain  DisplayName
+------  -----------
+CONTOSO Default Domain Policy
+
 .EXAMPLE
 .\Export-GroupPolicy.ps1 -All
+
+Domain  DisplayName
+------  -----------
+CONTOSO Default Domain Policy
+CONTOSO Default Domain Controllers Policy
 #>
 [CmdletBinding(DefaultParameterSetName='ByGUID')]
 Param(
@@ -138,6 +151,11 @@ Process
     Write-Debug "Server: $Server"
     Write-Debug "All: $All"
 
+    # Configure default display set for output type
+    Update-TypeData `
+        -TypeName GroupPolicy.Export `
+        -DefaultDisplayPropertySet Domain, DisplayName -Force
+
     if ([string]::IsNullOrEmpty($Server) -eq $true) {
         Write-Verbose "Server not specified, defaulting to `"first`" DC..."
 
@@ -161,17 +179,27 @@ Process
         'GetAll' {
             $groupPolicies = Get-GPO -Server $Server -All |
                 Sort-Object CreationTime
-          }
+        }
         default {
             throw "Unexpected parameter set ($($PSCmdlet.ParameterSetName))."
         }
     }
-    
+
     $groupPolicies |
         ForEach-Object {
             ExportGroupPolicyObject $_ $domainNetBiosName $Server
 
             ExportGroupPolicyReport $_ $domainNetBiosName $Server
+
+            [PSCustomObject] $output = [PSCustomObject][Ordered] @{
+                Domain = $domainNetBiosName
+                DisplayName = $_.DisplayName
+                Id = $_.Id
+            }
+
+            $output.PSTypeNames.Insert(0,'GroupPolicy.Export')
+
+            $output
         }
 
     FormatGpoManifestFile $domainNetBiosName

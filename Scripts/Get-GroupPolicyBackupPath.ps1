@@ -46,7 +46,8 @@ Process
         $domainNetBiosName,
         "GPOs")
 
-    $basePath = Resolve-Path $basePath
+    [Environment]::CurrentDirectory = $PSScriptRoot
+    $basePath = [IO.Path]::GetFullPath($basePath)
 
     $basePath
 }

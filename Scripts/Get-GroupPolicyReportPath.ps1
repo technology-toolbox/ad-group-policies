@@ -46,7 +46,8 @@ Process
         $domainNetBiosName,
         "GP Reports")
 
-    $basePath = Resolve-Path $basePath
+    [Environment]::CurrentDirectory = $PSScriptRoot
+    $basePath = [IO.Path]::GetFullPath($basePath)
 
     $basePath
 }

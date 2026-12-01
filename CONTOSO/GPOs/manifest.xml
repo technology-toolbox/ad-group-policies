@@ -1,5 +1,15 @@
 <Backups xmlns="http://www.microsoft.com/GroupPolicy/GPOOperations/Manifest" xmlns:mfst="http://www.microsoft.com/GroupPolicy/GPOOperations/Manifest" mfst:version="1.0">
   <BackupInst>
+    <GPOGuid><![CDATA[{3bdf15fa-1ad0-4530-abbf-97d37440de2c}]]></GPOGuid>
+    <GPODomain><![CDATA[corp.contoso.com]]></GPODomain>
+    <GPODomainGuid><![CDATA[{23ab8f37-732c-4394-a64c-c963e83bada0}]]></GPODomainGuid>
+    <GPODomainController><![CDATA[CON-DC07.corp.contoso.com]]></GPODomainController>
+    <BackupTime><![CDATA[2026-12-01T13:57:26]]></BackupTime>
+    <ID><![CDATA[{4A66C409-C245-4DD2-909B-D3C1754B5A17}]]></ID>
+    <Comment><![CDATA[]]></Comment>
+    <GPODisplayName><![CDATA[Windows LAPS]]></GPODisplayName>
+  </BackupInst>
+  <BackupInst>
     <GPOGuid><![CDATA[{407df273-8f53-47c9-9e9a-0dd62c59b776}]]></GPOGuid>
     <GPODomain><![CDATA[corp.contoso.com]]></GPODomain>
     <GPODomainGuid><![CDATA[{23ab8f37-732c-4394-a64c-c963e83bada0}]]></GPODomainGuid>

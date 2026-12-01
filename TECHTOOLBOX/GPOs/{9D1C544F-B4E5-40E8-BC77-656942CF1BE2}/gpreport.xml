@@ -7,8 +7,8 @@
   <Name>Default Domain Policy</Name>
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2006-08-16T13:19:19</CreatedTime>
-  <ModifiedTime>2025-04-25T18:49:29</ModifiedTime>
-  <ReadTime>2025-05-14T14:29:17.4188227Z</ReadTime>
+  <ModifiedTime>2026-12-01T18:36:00</ModifiedTime>
+  <ReadTime>2026-12-01T18:41:10.1211038Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DAD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-3914637029-2275272621-3670275343-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:PAI</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -127,11 +127,16 @@
   </SecurityDescriptor>
   <FilterDataAvailable>true</FilterDataAvailable>
   <Computer>
-    <VersionDirectory>61</VersionDirectory>
-    <VersionSysvol>61</VersionSysvol>
+    <VersionDirectory>68</VersionDirectory>
+    <VersionSysvol>68</VersionSysvol>
     <Enabled>true</Enabled>
     <ExtensionData>
       <Extension xmlns:q1="http://www.microsoft.com/GroupPolicy/Settings/Security" xsi:type="q1:SecuritySettings">
+        <q1:Account>
+          <q1:Name>AllowAdministratorLockout</q1:Name>
+          <q1:SettingBoolean>true</q1:SettingBoolean>
+          <q1:Type>Account Lockout</q1:Type>
+        </q1:Account>
         <q1:Account>
           <q1:Name>ClearTextPassword</q1:Name>
           <q1:SettingBoolean>false</q1:SettingBoolean>
@@ -139,12 +144,17 @@
         </q1:Account>
         <q1:Account>
           <q1:Name>LockoutBadCount</q1:Name>
-          <q1:SettingNumber>0</q1:SettingNumber>
+          <q1:SettingNumber>10</q1:SettingNumber>
+          <q1:Type>Account Lockout</q1:Type>
+        </q1:Account>
+        <q1:Account>
+          <q1:Name>LockoutDuration</q1:Name>
+          <q1:SettingNumber>15</q1:SettingNumber>
           <q1:Type>Account Lockout</q1:Type>
         </q1:Account>
         <q1:Account>
           <q1:Name>MaximumPasswordAge</q1:Name>
-          <q1:SettingNumber>42</q1:SettingNumber>
+          <q1:SettingNumber>4294967295</q1:SettingNumber>
           <q1:Type>Password</q1:Type>
         </q1:Account>
         <q1:Account>
@@ -154,7 +164,7 @@
         </q1:Account>
         <q1:Account>
           <q1:Name>MinimumPasswordLength</q1:Name>
-          <q1:SettingNumber>7</q1:SettingNumber>
+          <q1:SettingNumber>14</q1:SettingNumber>
           <q1:Type>Password</q1:Type>
         </q1:Account>
         <q1:Account>
@@ -166,6 +176,11 @@
           <q1:Name>PasswordHistorySize</q1:Name>
           <q1:SettingNumber>24</q1:SettingNumber>
           <q1:Type>Password</q1:Type>
+        </q1:Account>
+        <q1:Account>
+          <q1:Name>ResetLockoutCount</q1:Name>
+          <q1:SettingNumber>15</q1:SettingNumber>
+          <q1:Type>Account Lockout</q1:Type>
         </q1:Account>
         <q1:Account>
           <q1:Name>MaxClockSkew</q1:Name>
@@ -193,7 +208,20 @@
           <q1:Type>Kerberos</q1:Type>
         </q1:Account>
         <q1:SecurityOptions>
+          <q1:KeyName>MACHINE\System\CurrentControlSet\Control\Lsa\NoLMHash</q1:KeyName>
+          <q1:SettingNumber>1</q1:SettingNumber>
+          <q1:Display>
+            <q1:Name>Network security: Do not store LAN Manager hash value on next password change</q1:Name>
+            <q1:Units />
+            <q1:DisplayBoolean>true</q1:DisplayBoolean>
+          </q1:Display>
+        </q1:SecurityOptions>
+        <q1:SecurityOptions>
           <q1:SystemAccessPolicyName>ForceLogoffWhenHourExpire</q1:SystemAccessPolicyName>
+          <q1:SettingNumber>0</q1:SettingNumber>
+        </q1:SecurityOptions>
+        <q1:SecurityOptions>
+          <q1:SystemAccessPolicyName>LSAAnonymousNameLookup</q1:SystemAccessPolicyName>
           <q1:SettingNumber>0</q1:SettingNumber>
         </q1:SecurityOptions>
         <q1:Blocked>false</q1:Blocked>
@@ -262,22 +290,9 @@
   <User>
     <VersionDirectory>14</VersionDirectory>
     <VersionSysvol>14</VersionSysvol>
-    <Enabled>true</Enabled>
+    <Enabled>false</Enabled>
     <ExtensionData>
-      <Extension xmlns:q4="http://www.microsoft.com/GroupPolicy/Settings/RemoteInstallation" xsi:type="q4:RemoteInstallationSettings">
-        <q4:AutoSetupSetting>
-          <q4:Value>NotConfigured</q4:Value>
-        </q4:AutoSetupSetting>
-        <q4:CustomSetupSetting>
-          <q4:Value>Disabled</q4:Value>
-        </q4:CustomSetupSetting>
-        <q4:RestartSetupSetting>
-          <q4:Value>Disabled</q4:Value>
-        </q4:RestartSetupSetting>
-        <q4:ToolsSetting>
-          <q4:Value>Disabled</q4:Value>
-        </q4:ToolsSetting>
-      </Extension>
+      <Extension xmlns:q4="http://www.microsoft.com/GroupPolicy/Settings/RemoteInstallation" xsi:type="q4:RemoteInstallationSettings" />
       <Name>Remote Installation</Name>
     </ExtensionData>
     <ExtensionData>

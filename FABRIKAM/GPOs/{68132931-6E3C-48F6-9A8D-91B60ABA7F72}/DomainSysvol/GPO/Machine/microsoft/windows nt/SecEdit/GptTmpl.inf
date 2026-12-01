@@ -2,14 +2,18 @@
 Unicode=yes
 [System Access]
 MinimumPasswordAge = 1
-MaximumPasswordAge = 42
-MinimumPasswordLength = 7
+MaximumPasswordAge = -1
+MinimumPasswordLength = 14
 PasswordComplexity = 1
 PasswordHistorySize = 24
-LockoutBadCount = 0
+LockoutBadCount = 10
+ResetLockoutCount = 15
+LockoutDuration = 15
+AllowAdministratorLockout = 1
 RequireLogonToChangePassword = 0
 ForceLogoffWhenHourExpire = 0
 ClearTextPassword = 0
+LSAAnonymousNameLookup = 0
 [Kerberos Policy]
 MaxTicketAge = 10
 MaxRenewAge = 7
@@ -20,3 +24,4 @@ TicketValidateClient = 1
 signature="$CHICAGO$"
 Revision=1
 [Registry Values]
+MACHINE\System\CurrentControlSet\Control\Lsa\NoLMHash=4,1

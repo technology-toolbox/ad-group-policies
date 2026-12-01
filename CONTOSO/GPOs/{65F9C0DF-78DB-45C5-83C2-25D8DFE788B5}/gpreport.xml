@@ -7,8 +7,8 @@
   <Name>Default Domain Policy</Name>
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2016-12-06T16:42:11</CreatedTime>
-  <ModifiedTime>2025-04-24T23:15:41</ModifiedTime>
-  <ReadTime>2025-05-14T14:39:24.4654215Z</ReadTime>
+  <ModifiedTime>2026-12-01T17:06:52</ModifiedTime>
+  <ReadTime>2026-12-01T17:20:15.9994225Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DAD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;;CCLCSWRPWPLORCWDWO;;;DA)(A;;CCLCSWRPWPLORCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:PAI</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -87,11 +87,16 @@
   </SecurityDescriptor>
   <FilterDataAvailable>true</FilterDataAvailable>
   <Computer>
-    <VersionDirectory>10</VersionDirectory>
-    <VersionSysvol>10</VersionSysvol>
+    <VersionDirectory>29</VersionDirectory>
+    <VersionSysvol>29</VersionSysvol>
     <Enabled>true</Enabled>
     <ExtensionData>
       <Extension xmlns:q1="http://www.microsoft.com/GroupPolicy/Settings/Security" xsi:type="q1:SecuritySettings">
+        <q1:Account>
+          <q1:Name>AllowAdministratorLockout</q1:Name>
+          <q1:SettingBoolean>true</q1:SettingBoolean>
+          <q1:Type>Account Lockout</q1:Type>
+        </q1:Account>
         <q1:Account>
           <q1:Name>ClearTextPassword</q1:Name>
           <q1:SettingBoolean>false</q1:SettingBoolean>
@@ -99,12 +104,17 @@
         </q1:Account>
         <q1:Account>
           <q1:Name>LockoutBadCount</q1:Name>
-          <q1:SettingNumber>0</q1:SettingNumber>
+          <q1:SettingNumber>10</q1:SettingNumber>
+          <q1:Type>Account Lockout</q1:Type>
+        </q1:Account>
+        <q1:Account>
+          <q1:Name>LockoutDuration</q1:Name>
+          <q1:SettingNumber>15</q1:SettingNumber>
           <q1:Type>Account Lockout</q1:Type>
         </q1:Account>
         <q1:Account>
           <q1:Name>MaximumPasswordAge</q1:Name>
-          <q1:SettingNumber>42</q1:SettingNumber>
+          <q1:SettingNumber>4294967295</q1:SettingNumber>
           <q1:Type>Password</q1:Type>
         </q1:Account>
         <q1:Account>
@@ -114,7 +124,7 @@
         </q1:Account>
         <q1:Account>
           <q1:Name>MinimumPasswordLength</q1:Name>
-          <q1:SettingNumber>7</q1:SettingNumber>
+          <q1:SettingNumber>14</q1:SettingNumber>
           <q1:Type>Password</q1:Type>
         </q1:Account>
         <q1:Account>
@@ -126,6 +136,11 @@
           <q1:Name>PasswordHistorySize</q1:Name>
           <q1:SettingNumber>24</q1:SettingNumber>
           <q1:Type>Password</q1:Type>
+        </q1:Account>
+        <q1:Account>
+          <q1:Name>ResetLockoutCount</q1:Name>
+          <q1:SettingNumber>15</q1:SettingNumber>
+          <q1:Type>Account Lockout</q1:Type>
         </q1:Account>
         <q1:Account>
           <q1:Name>MaxClockSkew</q1:Name>
@@ -181,24 +196,11 @@
     </ExtensionData>
   </Computer>
   <User>
-    <VersionDirectory>1</VersionDirectory>
-    <VersionSysvol>1</VersionSysvol>
-    <Enabled>true</Enabled>
+    <VersionDirectory>3</VersionDirectory>
+    <VersionSysvol>3</VersionSysvol>
+    <Enabled>false</Enabled>
     <ExtensionData>
-      <Extension xmlns:q3="http://www.microsoft.com/GroupPolicy/Settings/RemoteInstallation" xsi:type="q3:RemoteInstallationSettings">
-        <q3:AutoSetupSetting>
-          <q3:Value>NotConfigured</q3:Value>
-        </q3:AutoSetupSetting>
-        <q3:CustomSetupSetting>
-          <q3:Value>Disabled</q3:Value>
-        </q3:CustomSetupSetting>
-        <q3:RestartSetupSetting>
-          <q3:Value>Disabled</q3:Value>
-        </q3:RestartSetupSetting>
-        <q3:ToolsSetting>
-          <q3:Value>Disabled</q3:Value>
-        </q3:ToolsSetting>
-      </Extension>
+      <Extension xmlns:q3="http://www.microsoft.com/GroupPolicy/Settings/RemoteInstallation" xsi:type="q3:RemoteInstallationSettings" />
       <Name>Remote Installation</Name>
     </ExtensionData>
   </User>

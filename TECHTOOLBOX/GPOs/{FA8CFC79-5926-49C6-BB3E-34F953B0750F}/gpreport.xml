@@ -8,7 +8,7 @@
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2026-11-30T14:04:08</CreatedTime>
   <ModifiedTime>2026-11-30T14:07:48</ModifiedTime>
-  <ReadTime>2026-12-01T19:13:23.4597478Z</ReadTime>
+  <ReadTime>2026-12-02T12:31:50.8168398Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DAD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-3914637029-2275272621-3670275343-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:AI(OU;CIIDSA;WPWD;;f30e3bc2-9ff0-11d1-b603-0000f80367c1;WD)(OU;CIIOIDSA;WP;f30e3bbe-9ff0-11d1-b603-0000f80367c1;bf967aa5-0de6-11d0-a285-00aa003049e2;WD)(OU;CIIOIDSA;WP;f30e3bbf-9ff0-11d1-b603-0000f80367c1;bf967aa5-0de6-11d0-a285-00aa003049e2;WD)</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -166,8 +166,20 @@
     <Enabled>false</Enabled>
   </User>
   <LinksTo>
-    <SOMName>Block Group Policies</SOMName>
-    <SOMPath>corp.technologytoolbox.com/Information Technology/Block Group Policies</SOMPath>
+    <SOMName>SharePoint Servers</SOMName>
+    <SOMPath>corp.technologytoolbox.com/Development/Resources/Servers/SharePoint Servers</SOMPath>
+    <Enabled>true</Enabled>
+    <NoOverride>false</NoOverride>
+  </LinksTo>
+  <LinksTo>
+    <SOMName>SharePoint Servers</SOMName>
+    <SOMPath>corp.technologytoolbox.com/Information Technology/Resources/Servers/SharePoint Servers</SOMPath>
+    <Enabled>true</Enabled>
+    <NoOverride>false</NoOverride>
+  </LinksTo>
+  <LinksTo>
+    <SOMName>SharePoint Servers</SOMName>
+    <SOMPath>corp.technologytoolbox.com/Quality Assurance/Resources/Servers/SharePoint Servers</SOMPath>
     <Enabled>true</Enabled>
     <NoOverride>false</NoOverride>
   </LinksTo>

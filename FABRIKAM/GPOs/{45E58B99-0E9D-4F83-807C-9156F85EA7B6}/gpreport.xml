@@ -7,8 +7,8 @@
   <Name>Remote Desktop Policy</Name>
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2013-05-10T10:38:45</CreatedTime>
-  <ModifiedTime>2025-05-06T11:54:01</ModifiedTime>
-  <ReadTime>2025-05-14T14:33:45.0504865Z</ReadTime>
+  <ModifiedTime>2026-12-02T23:23:58</ModifiedTime>
+  <ReadTime>2026-12-02T23:24:32.03835Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DUD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-1354021876-1831262814-3449474082-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:AI(OU;CIIDSA;WPWD;;f30e3bc2-9ff0-11d1-b603-0000f80367c1;WD)(OU;CIIOIDSA;WP;f30e3bbe-9ff0-11d1-b603-0000f80367c1;bf967aa5-0de6-11d0-a285-00aa003049e2;WD)(OU;CIIOIDSA;WP;f30e3bbf-9ff0-11d1-b603-0000f80367c1;bf967aa5-0de6-11d0-a285-00aa003049e2;WD)</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -127,22 +127,23 @@
   </SecurityDescriptor>
   <FilterDataAvailable>true</FilterDataAvailable>
   <Computer>
-    <VersionDirectory>6</VersionDirectory>
-    <VersionSysvol>6</VersionSysvol>
+    <VersionDirectory>7</VersionDirectory>
+    <VersionSysvol>7</VersionSysvol>
     <Enabled>true</Enabled>
     <ExtensionData>
       <Extension xmlns:q1="http://www.microsoft.com/GroupPolicy/Settings/WindowsFirewall" xsi:type="q1:WindowsFirewallSettings">
         <q1:GlobalSettings>
           <q1:PolicyVersion>
-            <q1:Value>522</q1:Value>
+            <q1:Value>534</q1:Value>
           </q1:PolicyVersion>
         </q1:GlobalSettings>
         <q1:InboundFirewallRules>
-          <q1:Version>2.10</q1:Version>
+          <q1:Version>2.20</q1:Version>
           <q1:Action>Allow</q1:Action>
-          <q1:Name>@FirewallAPI.dll,-28753</q1:Name>
+          <q1:Name>@FirewallAPI.dll,-28775</q1:Name>
           <q1:Dir>In</q1:Dir>
-          <q1:App>System</q1:App>
+          <q1:App>%SystemRoot%\system32\svchost.exe</q1:App>
+          <q1:Svc>termservice</q1:Svc>
           <q1:LPort>3389</q1:LPort>
           <q1:Protocol>6</q1:Protocol>
           <q1:Desc>@FirewallAPI.dll,-28756</q1:Desc>
@@ -155,91 +156,15 @@
     <ExtensionData>
       <Extension xmlns:q2="http://www.microsoft.com/GroupPolicy/Settings/Registry" xsi:type="q2:RegistrySettings">
         <q2:Policy>
-          <q2:Name>Windows Defender Firewall: Define inbound port exceptions</q2:Name>
+          <q2:Name>Do not allow passwords to be saved</q2:Name>
           <q2:State>Enabled</q2:State>
-          <q2:Explain>Allows you to view and change the inbound port exceptions list defined by Group Policy. Windows Defender Firewall uses two port exception lists: one is defined by Group Policy settings and the other is defined by the Windows Defender Firewall component in Control Panel.
+          <q2:Explain>Controls whether passwords can be saved on this computer from Remote Desktop Connection.
 
-If you enable this policy setting, you can view and change the inbound port exceptions list defined by Group Policy. To view this port exceptions list, enable the policy setting and then click the Show button. To add a port, enable the policy setting, note the syntax, click the Show button. In the Show Contents dialog box type a definition string that uses the syntax format. To remove a port, click its definition, and then press the DELETE key. To edit a definition, remove the current definition from the list and add a new one with different parameters. To allow administrators to add ports to the local port exceptions list that is defined by the Windows Defender Firewall component in Control Panel, also enable the "Windows Defender Firewall: Allow local port exceptions" policy setting.
+If you enable this setting the password saving checkbox in Remote Desktop Connection will be disabled and users will no longer be able to save passwords. When a user opens an RDP file using Remote Desktop Connection and saves his settings, any password that previously existed in the RDP file will be deleted.
 
-If you disable this policy setting, the port exceptions list defined by Group Policy is deleted, but other policy settings can continue to open or block ports. Also, if a local port exceptions list exists, it is ignored unless you enable the "Windows Defender Firewall: Allow local port exceptions" policy setting.
-
-If you do not configure this policy setting, Windows Defender Firewall uses only the local port exceptions list that administrators define by using the Windows Defender Firewall component in Control Panel. Other policy settings can continue to open or block ports.
-
-Note: If you type an invalid definition string, Windows Defender Firewall adds it to the list without checking for errors, and therefore you can accidentally create multiple entries for the same port with conflicting Scope or Status values. Scope parameters are combined for multiple entries. If entries have different Status values, any definition with the Status set to "disabled" overrides all definitions with the Status set to "enabled," and the port does not receive messages. Therefore, if you set the Status of a port to "disabled," you can prevent administrators from using the Windows Defender Firewall component in Control Panel to enable the port.
-
-Note: The only effect of setting the Status value to "disabled" is that Windows Defender Firewall ignores other definitions for that port that set the Status to "enabled." If another policy setting opens a port, or if a program in the program exceptions list asks Windows Defender Firewall to open a port, Windows Defender Firewall opens the port.
-
-Note: If any policy setting opens TCP port 445, Windows Defender Firewall allows inbound ICMP echo request messages (the message sent by the Ping utility), even if the "Windows Defender Firewall: Allow ICMP exceptions" policy setting would block them. Policy settings that can open TCP port 445 include "Windows Defender Firewall: Allow inbound file and printer sharing exception," "Windows Defender Firewall: Allow inbound remote administration exception," and "Windows Defender Firewall: Define inbound port exceptions."</q2:Explain>
-          <q2:Supported>At least Windows XP Professional with SP2</q2:Supported>
-          <q2:Category>Network/Network Connections/Windows Defender Firewall/Domain Profile</q2:Category>
-          <q2:ListBox>
-            <q2:Name>Define port exceptions:</q2:Name>
-            <q2:State>Enabled</q2:State>
-            <q2:ExplicitValue>false</q2:ExplicitValue>
-            <q2:Additive>true</q2:Additive>
-            <q2:Value>
-              <q2:Element>
-                <q2:Data>3389:tcp:*:enabled:Remote Desktop</q2:Data>
-              </q2:Element>
-            </q2:Value>
-          </q2:ListBox>
-          <q2:Text>
-            <q2:Name>Specify the port to open or block.</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>Syntax:</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>  &lt;Port&gt;:&lt;Transport&gt;:&lt;Scope&gt;:&lt;Status&gt;:&lt;Name&gt;</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>    &lt;Port&gt; is a decimal port number</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>    &lt;Transport&gt; is either "TCP" or "UDP"</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>    &lt;Scope&gt; is either "*" (for all networks) or</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>      a comma-separated list that contains</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>      any number or combination of these:</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>        IP addresses, such as 10.0.0.1</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>        Subnet descriptions, such as 10.2.3.0/24</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>        The string "localsubnet"</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>    &lt;Status&gt; is either "enabled" or "disabled"</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>    &lt;Name&gt; is a text string</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>Example:</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>The following definition string adds TCP port 80</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>to the port exceptions list and allows it to</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>receive messages from 10.0.0.1, 10.0.0.2, or any</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>system on the 10.3.4.x subnet:</q2:Name>
-          </q2:Text>
-          <q2:Text>
-            <q2:Name>  80:TCP:10.0.0.1,10.0.0.2,10.3.4.0/24:enabled:Web service</q2:Name>
-          </q2:Text>
+If you disable this setting or leave it not configured, the user will be able to save passwords using Remote Desktop Connection.</q2:Explain>
+          <q2:Supported>At least Windows Server 2003 operating systems with SP1 or Windows XP Professional with SP2</q2:Supported>
+          <q2:Category>Windows Components/Remote Desktop Services/Remote Desktop Connection Client</q2:Category>
         </q2:Policy>
         <q2:Policy>
           <q2:Name>Allow users to connect remotely by using Remote Desktop Services</q2:Name>
@@ -332,8 +257,8 @@ FIPS compliance can be configured through the System cryptography. Use FIPS comp
     </ExtensionData>
   </Computer>
   <User>
-    <VersionDirectory>0</VersionDirectory>
-    <VersionSysvol>0</VersionSysvol>
+    <VersionDirectory>1</VersionDirectory>
+    <VersionSysvol>1</VersionSysvol>
     <Enabled>false</Enabled>
   </User>
   <LinksTo>

@@ -223,9 +223,9 @@
     <GPOGuid><![CDATA[{f76c597b-09cd-41d6-8df6-504e7e521369}]]></GPOGuid>
     <GPODomain><![CDATA[corp.fabrikam.com]]></GPODomain>
     <GPODomainGuid><![CDATA[{392217a3-8119-47ee-ae41-50b8a7144a3c}]]></GPODomainGuid>
-    <GPODomainController><![CDATA[FAB-DC07.corp.fabrikam.com]]></GPODomainController>
-    <BackupTime><![CDATA[2025-05-14T14:33:44]]></BackupTime>
-    <ID><![CDATA[{D0188CD1-EBC6-4B1F-9267-F29AFDFCD0FF}]]></ID>
+    <GPODomainController><![CDATA[FAB-DC09.corp.fabrikam.com]]></GPODomainController>
+    <BackupTime><![CDATA[2026-12-02T23:24:20]]></BackupTime>
+    <ID><![CDATA[{45E58B99-0E9D-4F83-807C-9156F85EA7B6}]]></ID>
     <Comment><![CDATA[]]></Comment>
     <GPODisplayName><![CDATA[Remote Desktop Policy]]></GPODisplayName>
   </BackupInst>

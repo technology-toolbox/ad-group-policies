@@ -1385,7 +1385,7 @@ function showComponentProcessingDetails(srcElement) {
 </div><table class="title" >
 <tr><td colspan="2" class="gponame">Remote Desktop Policy</td></tr>
 <tr>
-    <td id="dtstamp">Data collected on: 5/14/2025 8:33:45 AM</td>
+    <td id="dtstamp">Data collected on: 12/2/2026 4:24:32 PM</td>
     <td><div id="objshowhide" tabindex="0" onclick="objshowhide_onClick();return false;"></div></td>
 </tr>
 </table>
@@ -1397,9 +1397,9 @@ function showComponentProcessingDetails(srcElement) {
 <tr><td scope="row">Domain</td><td>corp.fabrikam.com</td></tr>
 <tr><td scope="row">Owner</td><td>FABRIKAM\Domain Admins</td></tr>
 <tr><td scope="row">Created</td><td>5/10/2013 4:38:44 AM</td></tr>
-<tr><td scope="row">Modified</td><td>5/6/2025 5:54:00 AM</td></tr>
-<tr><td scope="row">User Revisions</td><td>0 (AD), 0 (SYSVOL)</td></tr>
-<tr><td scope="row">Computer Revisions</td><td>6 (AD), 6 (SYSVOL)</td></tr>
+<tr><td scope="row">Modified</td><td>12/2/2026 4:23:58 PM</td></tr>
+<tr><td scope="row">User Revisions</td><td>1 (AD), 1 (SYSVOL)</td></tr>
+<tr><td scope="row">Computer Revisions</td><td>7 (AD), 7 (SYSVOL)</td></tr>
 <tr><td scope="row">Unique ID</td><td>{f76c597b-09cd-41d6-8df6-504e7e521369}</td></tr>
 <tr><td scope="row">GPO Status</td><td>User settings disabled</td></tr>
 </table></div></div>
@@ -1443,7 +1443,7 @@ function showComponentProcessingDetails(srcElement) {
     <div class="container">
 <div class="he4i"><table class="info" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Policy version</td><td>2.10</td></tr>
+<tr><td>Policy version</td><td>2.22</td></tr>
 <tr><td>Disable stateful FTP</td><td>Not Configured</td></tr>
 <tr><td>Disable stateful PPTP</td><td>Not Configured</td></tr>
 <tr><td>IPsec exempt</td><td>Not Configured</td></tr>
@@ -1456,10 +1456,10 @@ function showComponentProcessingDetails(srcElement) {
     <div class="container">
 <div class="he4i"><table class="info" >
 <tr><th scope="col">Name</th><th scope="col">Description</th></tr>
-<tr><td>Remote Desktop (TCP-In)</td><td>Inbound rule for the Remote Desktop service to allow RDP traffic. [TCP 3389]</td></tr>
+<tr><td>Remote Desktop - User Mode (TCP-In)</td><td>Inbound rule for the Remote Desktop service to allow RDP traffic. [TCP 3389]</td></tr>
 <tr><td colspan="2"><table class="subtable" ><tr><td>This rule might contain some elements that cannot be interpreted by the current version of GPMC reporting module</td><td></td></tr>
 <tr><td>Enabled</td><td>True</td></tr>
-<tr><td>Program</td><td>System</td></tr>
+<tr><td>Program</td><td>%SystemRoot%\system32\svchost.exe</td></tr>
 <tr><td>Action</td><td>Allow</td></tr>
 <tr><td>Security</td><td>Require authentication</td></tr>
 <tr><td>Authorized computers</td><td></td></tr>
@@ -1472,7 +1472,7 @@ function showComponentProcessingDetails(srcElement) {
 <tr><td>Remote scope</td><td>Any</td></tr>
 <tr><td>Profile</td><td>All</td></tr>
 <tr><td>Network interface type</td><td>All</td></tr>
-<tr><td>Service</td><td>All programs and services</td></tr>
+<tr><td>Service</td><td>termservice</td></tr>
 <tr><td>Allow edge traversal</td><td>False</td></tr>
 <tr><td>Group</td><td>Remote Desktop</td></tr>
 </table></td></tr></table>
@@ -1480,15 +1480,11 @@ function showComponentProcessingDetails(srcElement) {
     <div class="container">
 </div></div></div></div><div class="filler"></div>
 <div class="he1"><span class="sectionTitle" tabindex="0">Administrative Templates</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i">Policy definitions (ADMX files) retrieved from the local computer.</div><div class="he3"><span class="sectionTitle" tabindex="0">Network/Network Connections/Windows Defender Firewall/Domain Profile</span><a class="expando" href="#"></a></div>
+<div class="container"><div class="he4i">Policy definitions (ADMX files) retrieved from the central store.</div><div class="he3"><span class="sectionTitle" tabindex="0">Windows Components/Remote Desktop Services/Remote Desktop Connection Client</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info3" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th><th scope="col">Comment</th></tr>
-<tr><td><span class="explainlink" tabindex="0" onkeypress="javascript:showExplainText(this); return false;" onclick="javascript:showExplainText(this); return false;" gpmc_settingName="Windows Defender Firewall: Define inbound port exceptions" gpmc_settingPath="Computer Configuration/Administrative Templates/Network/Network Connections/Windows Defender Firewall/Domain Profile" gpmc_settingDescription="Allows you to view and change the inbound port exceptions list defined by Group Policy. Windows Defender Firewall uses two port exception lists: one is defined by Group Policy settings and the other is defined by the Windows Defender Firewall component in Control Panel.&lt;br/&gt;&lt;br/&gt;If you enable this policy setting, you can view and change the inbound port exceptions list defined by Group Policy. To view this port exceptions list, enable the policy setting and then click the Show button. To add a port, enable the policy setting, note the syntax, click the Show button. In the Show Contents dialog box type a definition string that uses the syntax format. To remove a port, click its definition, and then press the DELETE key. To edit a definition, remove the current definition from the list and add a new one with different parameters. To allow administrators to add ports to the local port exceptions list that is defined by the Windows Defender Firewall component in Control Panel, also enable the &amp;quot;Windows Defender Firewall: Allow local port exceptions&amp;quot; policy setting.&lt;br/&gt;&lt;br/&gt;If you disable this policy setting, the port exceptions list defined by Group Policy is deleted, but other policy settings can continue to open or block ports. Also, if a local port exceptions list exists, it is ignored unless you enable the &amp;quot;Windows Defender Firewall: Allow local port exceptions&amp;quot; policy setting.&lt;br/&gt;&lt;br/&gt;If you do not configure this policy setting, Windows Defender Firewall uses only the local port exceptions list that administrators define by using the Windows Defender Firewall component in Control Panel. Other policy settings can continue to open or block ports.&lt;br/&gt;&lt;br/&gt;Note: If you type an invalid definition string, Windows Defender Firewall adds it to the list without checking for errors, and therefore you can accidentally create multiple entries for the same port with conflicting Scope or Status values. Scope parameters are combined for multiple entries. If entries have different Status values, any definition with the Status set to &amp;quot;disabled&amp;quot; overrides all definitions with the Status set to &amp;quot;enabled,&amp;quot; and the port does not receive messages. Therefore, if you set the Status of a port to &amp;quot;disabled,&amp;quot; you can prevent administrators from using the Windows Defender Firewall component in Control Panel to enable the port.&lt;br/&gt;&lt;br/&gt;Note: The only effect of setting the Status value to &amp;quot;disabled&amp;quot; is that Windows Defender Firewall ignores other definitions for that port that set the Status to &amp;quot;enabled.&amp;quot; If another policy setting opens a port, or if a program in the program exceptions list asks Windows Defender Firewall to open a port, Windows Defender Firewall opens the port.&lt;br/&gt;&lt;br/&gt;Note: If any policy setting opens TCP port 445, Windows Defender Firewall allows inbound ICMP echo request messages (the message sent by the Ping utility), even if the &amp;quot;Windows Defender Firewall: Allow ICMP exceptions&amp;quot; policy setting would block them. Policy settings that can open TCP port 445 include &amp;quot;Windows Defender Firewall: Allow inbound file and printer sharing exception,&amp;quot; &amp;quot;Windows Defender Firewall: Allow inbound remote administration exception,&amp;quot; and &amp;quot;Windows Defender Firewall: Define inbound port exceptions.&amp;quot;" gpmc_supported="At least Windows XP Professional with SP2">Windows Defender Firewall: Define inbound port exceptions</span></td><td>Enabled</td><td></td></tr>
-<tr><td colspan="3"><table class="subtable_frame" >
-<tr><td colspan="2"><table class="subtable" >
-<tr><th scope="col">Define port exceptions:</th></tr>
-<tr><td>3389:tcp:*:enabled:Remote Desktop</td></tr>
-</table></td></tr><tr><td colspan="2">Specify the port to open or block.</td></tr><tr><td colspan="2">Syntax:</td></tr><tr><td colspan="2">  &lt;Port&gt;:&lt;Transport&gt;:&lt;Scope&gt;:&lt;Status&gt;:&lt;Name&gt;</td></tr><tr><td colspan="2">    &lt;Port&gt; is a decimal port number</td></tr><tr><td colspan="2">    &lt;Transport&gt; is either &quot;TCP&quot; or &quot;UDP&quot;</td></tr><tr><td colspan="2">    &lt;Scope&gt; is either &quot;*&quot; (for all networks) or</td></tr><tr><td colspan="2">      a comma-separated list that contains</td></tr><tr><td colspan="2">      any number or combination of these:</td></tr><tr><td colspan="2">        IP addresses, such as 10.0.0.1</td></tr><tr><td colspan="2">        Subnet descriptions, such as 10.2.3.0/24</td></tr><tr><td colspan="2">        The string &quot;localsubnet&quot;</td></tr><tr><td colspan="2">    &lt;Status&gt; is either &quot;enabled&quot; or &quot;disabled&quot;</td></tr><tr><td colspan="2">    &lt;Name&gt; is a text string</td></tr><tr><td colspan="2">Example:</td></tr><tr><td colspan="2">The following definition string adds TCP port 80</td></tr><tr><td colspan="2">to the port exceptions list and allows it to</td></tr><tr><td colspan="2">receive messages from 10.0.0.1, 10.0.0.2, or any</td></tr><tr><td colspan="2">system on the 10.3.4.x subnet:</td></tr><tr><td colspan="2">  80:TCP:10.0.0.1,10.0.0.2,10.3.4.0/24:enabled:Web service</td></tr></table></td></tr></table>
+<tr><td><span class="explainlink" tabindex="0" onkeypress="javascript:showExplainText(this); return false;" onclick="javascript:showExplainText(this); return false;" gpmc_settingName="Do not allow passwords to be saved" gpmc_settingPath="Computer Configuration/Administrative Templates/Windows Components/Remote Desktop Services/Remote Desktop Connection Client" gpmc_settingDescription="Controls whether passwords can be saved on this computer from Remote Desktop Connection.&lt;br/&gt;&lt;br/&gt;If you enable this setting the password saving checkbox in Remote Desktop Connection will be disabled and users will no longer be able to save passwords. When a user opens an RDP file using Remote Desktop Connection and saves his settings, any password that previously existed in the RDP file will be deleted.&lt;br/&gt;&lt;br/&gt;If you disable this setting or leave it not configured, the user will be able to save passwords using Remote Desktop Connection." gpmc_supported="At least Windows Server 2003 operating systems with SP1 or Windows XP Professional with SP2">Do not allow passwords to be saved</span></td><td>Enabled</td><td></td></tr>
+</table>
 </div></div><div class="he3"><span class="sectionTitle" tabindex="0">Windows Components/Remote Desktop Services/Remote Desktop Session Host/Connections</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info3" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th><th scope="col">Comment</th></tr>

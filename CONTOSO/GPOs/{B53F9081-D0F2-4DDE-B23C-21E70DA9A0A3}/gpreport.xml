@@ -7,8 +7,8 @@
   <Name>Remote Desktop Policy</Name>
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2018-08-07T17:35:29</CreatedTime>
-  <ModifiedTime>2025-05-06T11:46:44</ModifiedTime>
-  <ReadTime>2025-05-14T14:39:25.2510671Z</ReadTime>
+  <ModifiedTime>2026-12-02T22:31:54</ModifiedTime>
+  <ReadTime>2026-12-02T22:35:50.100601Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DAD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;DC)(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;LCRPRC;;;DC)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:AI(OU;CIIDSA;WPWD;;f30e3bc2-9ff0-11d1-b603-0000f80367c1;WD)(OU;CIIOIDSA;WP;f30e3bbe-9ff0-11d1-b603-0000f80367c1;bf967aa5-0de6-11d0-a285-00aa003049e2;WD)(OU;CIIOIDSA;WP;f30e3bbf-9ff0-11d1-b603-0000f80367c1;bf967aa5-0de6-11d0-a285-00aa003049e2;WD)</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -147,8 +147,8 @@
   </SecurityDescriptor>
   <FilterDataAvailable>true</FilterDataAvailable>
   <Computer>
-    <VersionDirectory>21</VersionDirectory>
-    <VersionSysvol>21</VersionSysvol>
+    <VersionDirectory>22</VersionDirectory>
+    <VersionSysvol>22</VersionSysvol>
     <Enabled>true</Enabled>
     <ExtensionData>
       <Extension xmlns:q1="http://www.microsoft.com/GroupPolicy/Settings/WindowsFirewall" xsi:type="q1:WindowsFirewallSettings">
@@ -175,6 +175,17 @@
     </ExtensionData>
     <ExtensionData>
       <Extension xmlns:q2="http://www.microsoft.com/GroupPolicy/Settings/Registry" xsi:type="q2:RegistrySettings">
+        <q2:Policy>
+          <q2:Name>Do not allow passwords to be saved</q2:Name>
+          <q2:State>Enabled</q2:State>
+          <q2:Explain>Controls whether passwords can be saved on this computer from Remote Desktop Connection.
+
+If you enable this setting the password saving checkbox in Remote Desktop Connection will be disabled and users will no longer be able to save passwords. When a user opens an RDP file using Remote Desktop Connection and saves his settings, any password that previously existed in the RDP file will be deleted.
+
+If you disable this setting or leave it not configured, the user will be able to save passwords using Remote Desktop Connection.</q2:Explain>
+          <q2:Supported>At least Windows Server 2003 operating systems with SP1 or Windows XP Professional with SP2</q2:Supported>
+          <q2:Category>Windows Components/Remote Desktop Services/Remote Desktop Connection Client</q2:Category>
+        </q2:Policy>
         <q2:Policy>
           <q2:Name>Allow users to connect remotely by using Remote Desktop Services</q2:Name>
           <q2:State>Enabled</q2:State>

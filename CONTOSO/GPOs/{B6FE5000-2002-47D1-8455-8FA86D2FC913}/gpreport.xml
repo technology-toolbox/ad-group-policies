@@ -7,8 +7,8 @@
   <Name>Default Domain Controllers Policy</Name>
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2016-12-06T16:42:11</CreatedTime>
-  <ModifiedTime>2025-05-06T11:46:46</ModifiedTime>
-  <ReadTime>2025-05-14T14:39:24.813822Z</ReadTime>
+  <ModifiedTime>2026-12-02T18:28:35</ModifiedTime>
+  <ReadTime>2026-12-02T18:32:33.4515871Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DAD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;;CCLCSWRPWPLORCWDWO;;;DA)(A;;CCLCSWRPWPLORCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:PAI</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -87,106 +87,92 @@
   </SecurityDescriptor>
   <FilterDataAvailable>true</FilterDataAvailable>
   <Computer>
-    <VersionDirectory>3</VersionDirectory>
-    <VersionSysvol>3</VersionSysvol>
+    <VersionDirectory>28</VersionDirectory>
+    <VersionSysvol>28</VersionSysvol>
     <Enabled>true</Enabled>
     <ExtensionData>
       <Extension xmlns:q1="http://www.microsoft.com/GroupPolicy/Settings/Security" xsi:type="q1:SecuritySettings">
         <q1:UserRightsAssignment>
           <q1:Name>SeAssignPrimaryTokenPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeAuditPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeBackupPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeBatchLogonRight</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-559</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Performance Log Users</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-559</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Performance Log Users</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeChangeNotifyPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-90-0</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Window Manager\Window Manager Group</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-554</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Pre-Windows 2000 Compatible Access</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-1-0</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Everyone</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-11</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\Authenticated Users</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-1-0</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Everyone</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
           </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeCreatePagefilePrivilege</q1:Name>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
+          </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
           </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeDebugPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-554</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Pre-Windows 2000 Compatible Access</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-90-0</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Window Manager\Window Manager Group</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
@@ -199,62 +185,31 @@
         <q1:UserRightsAssignment>
           <q1:Name>SeIncreaseBasePriorityPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-90-0</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Window Manager\Window Manager Group</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-90-0</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Window Manager\Window Manager Group</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeIncreaseQuotaPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-20</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\NETWORK SERVICE</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
-          </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeInteractiveLogonRight</q1:Name>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-9</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-550</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Print Operators</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-548</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Account Operators</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
-          <q1:Name>SeLoadDriverPrivilege</q1:Name>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-550</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Print Operators</Name>
-          </q1:Member>
+          <q1:Name>SeInteractiveLogonRight</q1:Name>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
@@ -274,34 +229,8 @@
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-554</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Pre-Windows 2000 Compatible Access</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-11</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\Authenticated Users</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-1-0</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">Everyone</Name>
-          </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeProfileSingleProcessPrivilege</q1:Name>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
-          </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeRemoteShutdownPrivilege</q1:Name>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
@@ -311,82 +240,61 @@
         <q1:UserRightsAssignment>
           <q1:Name>SeRestorePrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
-          </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeSecurityPrivilege</q1:Name>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeShutdownPrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
           </q1:Member>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-550</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Print Operators</Name>
           </q1:Member>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
-          </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeSystemEnvironmentPrivilege</q1:Name>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-551</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Backup Operators</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeSystemProfilePrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-80-3139157870-2983391045-3678747466-658725712-1809340420</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT SERVICE\WdiServiceHost</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-80-3139157870-2983391045-3678747466-658725712-1809340420</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT SERVICE\WdiServiceHost</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
           <q1:Name>SeSystemTimePrivilege</q1:Name>
           <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
-          </q1:Member>
-          <q1:Member>
-            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
-            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
-          </q1:Member>
-          <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-19</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">NT AUTHORITY\LOCAL SERVICE</Name>
           </q1:Member>
-        </q1:UserRightsAssignment>
-        <q1:UserRightsAssignment>
-          <q1:Name>SeTakeOwnershipPrivilege</q1:Name>
           <q1:Member>
             <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-544</SID>
             <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Administrators</Name>
+          </q1:Member>
+          <q1:Member>
+            <SID xmlns="http://www.microsoft.com/GroupPolicy/Types">S-1-5-32-549</SID>
+            <Name xmlns="http://www.microsoft.com/GroupPolicy/Types">BUILTIN\Server Operators</Name>
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:UserRightsAssignment>
@@ -397,39 +305,12 @@
           </q1:Member>
         </q1:UserRightsAssignment>
         <q1:SecurityOptions>
-          <q1:KeyName>MACHINE\System\CurrentControlSet\Services\LanManServer\Parameters\EnableSecuritySignature</q1:KeyName>
-          <q1:SettingNumber>1</q1:SettingNumber>
-          <q1:Display>
-            <q1:Name>Microsoft network server: Digitally sign communications (if client agrees)</q1:Name>
-            <q1:Units />
-            <q1:DisplayBoolean>true</q1:DisplayBoolean>
-          </q1:Display>
-        </q1:SecurityOptions>
-        <q1:SecurityOptions>
-          <q1:KeyName>MACHINE\System\CurrentControlSet\Services\LanManServer\Parameters\RequireSecuritySignature</q1:KeyName>
-          <q1:SettingNumber>1</q1:SettingNumber>
-          <q1:Display>
-            <q1:Name>Microsoft network server: Digitally sign communications (always)</q1:Name>
-            <q1:Units />
-            <q1:DisplayBoolean>true</q1:DisplayBoolean>
-          </q1:Display>
-        </q1:SecurityOptions>
-        <q1:SecurityOptions>
-          <q1:KeyName>MACHINE\System\CurrentControlSet\Services\Netlogon\Parameters\RequireSignOrSeal</q1:KeyName>
-          <q1:SettingNumber>1</q1:SettingNumber>
-          <q1:Display>
-            <q1:Name>Domain member: Digitally encrypt or sign secure channel data (always)</q1:Name>
-            <q1:Units />
-            <q1:DisplayBoolean>true</q1:DisplayBoolean>
-          </q1:Display>
-        </q1:SecurityOptions>
-        <q1:SecurityOptions>
           <q1:KeyName>MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\LDAPServerIntegrity</q1:KeyName>
-          <q1:SettingNumber>1</q1:SettingNumber>
+          <q1:SettingNumber>2</q1:SettingNumber>
           <q1:Display>
             <q1:Name>Domain controller: LDAP server signing requirements</q1:Name>
             <q1:Units />
-            <q1:DisplayString>None</q1:DisplayString>
+            <q1:DisplayString>Require signing</q1:DisplayString>
           </q1:Display>
         </q1:SecurityOptions>
         <q1:Blocked>false</q1:Blocked>

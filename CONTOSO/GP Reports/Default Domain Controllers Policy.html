@@ -1385,7 +1385,7 @@ function showComponentProcessingDetails(srcElement) {
 </div><table class="title" >
 <tr><td colspan="2" class="gponame">Default Domain Controllers Policy</td></tr>
 <tr>
-    <td id="dtstamp">Data collected on: 5/14/2025 8:39:24 AM</td>
+    <td id="dtstamp">Data collected on: 12/2/2026 11:32:33 AM</td>
     <td><div id="objshowhide" tabindex="0" onclick="objshowhide_onClick();return false;"></div></td>
 </tr>
 </table>
@@ -1397,9 +1397,9 @@ function showComponentProcessingDetails(srcElement) {
 <tr><td scope="row">Domain</td><td>corp.contoso.com</td></tr>
 <tr><td scope="row">Owner</td><td>CONTOSO\Domain Admins</td></tr>
 <tr><td scope="row">Created</td><td>12/6/2016 9:42:10 AM</td></tr>
-<tr><td scope="row">Modified</td><td>5/6/2025 5:46:46 AM</td></tr>
+<tr><td scope="row">Modified</td><td>12/2/2026 11:28:34 AM</td></tr>
 <tr><td scope="row">User Revisions</td><td>1 (AD), 1 (SYSVOL)</td></tr>
-<tr><td scope="row">Computer Revisions</td><td>3 (AD), 3 (SYSVOL)</td></tr>
+<tr><td scope="row">Computer Revisions</td><td>28 (AD), 28 (SYSVOL)</td></tr>
 <tr><td scope="row">Unique ID</td><td>{6ac1786c-016f-11d2-945f-00c04fb984f9}</td></tr>
 <tr><td scope="row">GPO Status</td><td>User settings disabled</td></tr>
 </table></div></div>
@@ -1439,47 +1439,28 @@ function showComponentProcessingDetails(srcElement) {
         <div class="container"><div class="he3"><span class="sectionTitle" tabindex="0">Local Policies/User Rights Assignment</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Access this computer from the network</td><td>NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS, BUILTIN\Pre-Windows 2000 Compatible Access, BUILTIN\Administrators, NT AUTHORITY\Authenticated Users, Everyone</td></tr>
+<tr><td>Access this computer from the network</td><td>NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS, NT AUTHORITY\Authenticated Users, BUILTIN\Administrators</td></tr>
 <tr><td>Add workstations to domain</td><td>NT AUTHORITY\Authenticated Users</td></tr>
-<tr><td>Adjust memory quotas for a process</td><td>BUILTIN\Administrators, NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE</td></tr>
-<tr><td>Allow log on locally</td><td>NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS, BUILTIN\Backup Operators, BUILTIN\Print Operators, BUILTIN\Server Operators, BUILTIN\Account Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Back up files and directories</td><td>BUILTIN\Backup Operators, BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Bypass traverse checking</td><td>Window Manager\Window Manager Group, BUILTIN\Pre-Windows 2000 Compatible Access, BUILTIN\Administrators, NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\Authenticated Users, Everyone</td></tr>
-<tr><td>Change the system time</td><td>BUILTIN\Server Operators, BUILTIN\Administrators, NT AUTHORITY\LOCAL SERVICE</td></tr>
-<tr><td>Create a pagefile</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Debug programs</td><td>BUILTIN\Administrators</td></tr>
+<tr><td>Adjust memory quotas for a process</td><td>NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE, BUILTIN\Administrators</td></tr>
+<tr><td>Allow log on locally</td><td>BUILTIN\Administrators</td></tr>
+<tr><td>Back up files and directories</td><td>BUILTIN\Administrators, BUILTIN\Server Operators, BUILTIN\Backup Operators</td></tr>
+<tr><td>Bypass traverse checking</td><td>Everyone, NT AUTHORITY\Authenticated Users, NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE, BUILTIN\Administrators, BUILTIN\Pre-Windows 2000 Compatible Access, Window Manager\Window Manager Group</td></tr>
+<tr><td>Change the system time</td><td>NT AUTHORITY\LOCAL SERVICE, BUILTIN\Administrators, BUILTIN\Server Operators</td></tr>
 <tr><td>Enable computer and user accounts to be trusted for delegation</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Force shutdown from a remote system</td><td>BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Generate security audits</td><td>NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE</td></tr>
-<tr><td>Increase scheduling priority</td><td>Window Manager\Window Manager Group, BUILTIN\Administrators</td></tr>
-<tr><td>Load and unload device drivers</td><td>BUILTIN\Print Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Log on as a batch job</td><td>BUILTIN\Performance Log Users, BUILTIN\Backup Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Manage auditing and security log</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Modify firmware environment values</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Profile single process</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Profile system performance</td><td>NT SERVICE\WdiServiceHost, BUILTIN\Administrators</td></tr>
+<tr><td>Generate security audits</td><td>NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE</td></tr>
+<tr><td>Increase scheduling priority</td><td>BUILTIN\Administrators, Window Manager\Window Manager Group</td></tr>
+<tr><td>Log on as a batch job</td><td>BUILTIN\Administrators, BUILTIN\Backup Operators, BUILTIN\Performance Log Users</td></tr>
+<tr><td>Profile system performance</td><td>BUILTIN\Administrators, NT SERVICE\WdiServiceHost</td></tr>
 <tr><td>Remove computer from docking station</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Replace a process level token</td><td>NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE</td></tr>
-<tr><td>Restore files and directories</td><td>BUILTIN\Backup Operators, BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Shut down the system</td><td>BUILTIN\Backup Operators, BUILTIN\Print Operators, BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Take ownership of files or other objects</td><td>BUILTIN\Administrators</td></tr>
+<tr><td>Replace a process level token</td><td>NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE</td></tr>
+<tr><td>Restore files and directories</td><td>BUILTIN\Administrators, BUILTIN\Server Operators, BUILTIN\Backup Operators</td></tr>
+<tr><td>Shut down the system</td><td>BUILTIN\Administrators, BUILTIN\Server Operators, BUILTIN\Print Operators, BUILTIN\Backup Operators</td></tr>
 </table>
 </div></div><div class="he3"><span class="sectionTitle" tabindex="0">Local Policies/Security Options</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4h"><span class="sectionTitle" tabindex="0">Domain Controller</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Domain controller: LDAP server signing requirements</td><td>None</td></tr>
-</table>
-</div></div><div class="he4h"><span class="sectionTitle" tabindex="0">Domain Member</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i"><table class="info" >
-<tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Domain member: Digitally encrypt or sign secure channel data (always)</td><td>Enabled</td></tr>
-</table>
-</div></div><div class="he4h"><span class="sectionTitle" tabindex="0">Microsoft Network Server</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i"><table class="info" >
-<tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Microsoft network server: Digitally sign communications (always)</td><td>Enabled</td></tr>
-<tr><td>Microsoft network server: Digitally sign communications (if client agrees)</td><td>Enabled</td></tr>
+<tr><td>Domain controller: LDAP server signing requirements</td><td>Require signing</td></tr>
 </table>
 </div></div></div></div></div></div></div>
 <div class="filler"></div>

@@ -1,7 +1,11 @@
 [Unicode]
 Unicode=yes
 [System Access]
+ForceLogoffWhenHourExpire = 0
 NewAdministratorName = "icebrg"
+LSAAnonymousNameLookup = 0
+EnableAdminAccount = 0
+EnableGuestAccount = 0
 [Version]
 signature="$CHICAGO$"
 Revision=1
@@ -53,3 +57,4 @@ MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System\EnableInstalle
 MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System\ConsentPromptBehaviorAdmin=4,2
 MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Winlogon\ScRemoveOption=1,"1"
 MACHINE\System\CurrentControlSet\Services\Netlogon\Parameters\DisablePasswordChange=4,0
+MACHINE\System\CurrentControlSet\Control\Lsa\NoLMHash=4,1

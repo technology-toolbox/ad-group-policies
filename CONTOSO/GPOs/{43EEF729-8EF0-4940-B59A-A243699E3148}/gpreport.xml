@@ -7,8 +7,8 @@
   <Name>Default Domain Policy</Name>
   <IncludeComments>true</IncludeComments>
   <CreatedTime>2016-12-06T16:42:11</CreatedTime>
-  <ModifiedTime>2026-12-01T17:06:52</ModifiedTime>
-  <ReadTime>2026-12-01T17:20:15.9994225Z</ReadTime>
+  <ModifiedTime>2026-12-03T12:16:31</ModifiedTime>
+  <ReadTime>2026-12-03T12:20:26.838133Z</ReadTime>
   <SecurityDescriptor>
     <SDDL xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">O:DAG:DAD:PAI(OA;CI;CR;edacfd8f-ffb3-11d1-b41d-00a0c968f939;;AU)(A;;CCLCSWRPWPLORCWDWO;;;DA)(A;;CCLCSWRPWPLORCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;DA)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;S-1-5-21-1816329458-1591065924-950682089-519)(A;CI;LCRPLORC;;;ED)(A;CI;LCRPLORC;;;AU)(A;CI;CCDCLCSWRPWPDTLOSDRCWDWO;;;SY)(A;CIIO;CCDCLCSWRPWPDTLOSDRCWDWO;;;CO)S:PAI</SDDL>
     <Owner xmlns="http://www.microsoft.com/GroupPolicy/Types/Security">
@@ -87,8 +87,8 @@
   </SecurityDescriptor>
   <FilterDataAvailable>true</FilterDataAvailable>
   <Computer>
-    <VersionDirectory>29</VersionDirectory>
-    <VersionSysvol>29</VersionSysvol>
+    <VersionDirectory>35</VersionDirectory>
+    <VersionSysvol>35</VersionSysvol>
     <Enabled>true</Enabled>
     <ExtensionData>
       <Extension xmlns:q1="http://www.microsoft.com/GroupPolicy/Settings/Security" xsi:type="q1:SecuritySettings">
@@ -167,23 +167,6 @@
           <q1:SettingBoolean>true</q1:SettingBoolean>
           <q1:Type>Kerberos</q1:Type>
         </q1:Account>
-        <q1:SecurityOptions>
-          <q1:KeyName>MACHINE\System\CurrentControlSet\Control\Lsa\NoLMHash</q1:KeyName>
-          <q1:SettingNumber>1</q1:SettingNumber>
-          <q1:Display>
-            <q1:Name>Network security: Do not store LAN Manager hash value on next password change</q1:Name>
-            <q1:Units />
-            <q1:DisplayBoolean>true</q1:DisplayBoolean>
-          </q1:Display>
-        </q1:SecurityOptions>
-        <q1:SecurityOptions>
-          <q1:SystemAccessPolicyName>ForceLogoffWhenHourExpire</q1:SystemAccessPolicyName>
-          <q1:SettingNumber>0</q1:SettingNumber>
-        </q1:SecurityOptions>
-        <q1:SecurityOptions>
-          <q1:SystemAccessPolicyName>LSAAnonymousNameLookup</q1:SystemAccessPolicyName>
-          <q1:SettingNumber>0</q1:SettingNumber>
-        </q1:SecurityOptions>
         <q1:Blocked>false</q1:Blocked>
       </Extension>
       <Name>Security</Name>

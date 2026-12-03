@@ -1,0 +1,24 @@
+[Unicode]
+Unicode=yes
+[Registry Values]
+MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\LDAPServerIntegrity=4,2
+[Version]
+signature="$CHICAGO$"
+Revision=1
+[Privilege Rights]
+SeAssignPrimaryTokenPrivilege = *S-1-5-20,*S-1-5-19
+SeAuditPrivilege = *S-1-5-20,*S-1-5-19
+SeBackupPrivilege = *S-1-5-32-551,*S-1-5-32-549,*S-1-5-32-544
+SeBatchLogonRight = *S-1-5-32-559,*S-1-5-32-551,*S-1-5-32-544
+SeChangeNotifyPrivilege = *S-1-5-90-0,*S-1-5-32-554,*S-1-5-32-544,*S-1-5-20,*S-1-5-19,*S-1-5-11,*S-1-1-0
+SeIncreaseBasePriorityPrivilege = *S-1-5-90-0,*S-1-5-32-544
+SeIncreaseQuotaPrivilege = *S-1-5-32-544,*S-1-5-20,*S-1-5-19
+SeInteractiveLogonRight = *S-1-5-32-544
+SeMachineAccountPrivilege = *S-1-5-11
+SeNetworkLogonRight = *S-1-5-32-544,*S-1-5-11,*S-1-5-9
+SeRestorePrivilege = *S-1-5-32-551,*S-1-5-32-549,*S-1-5-32-544
+SeShutdownPrivilege = *S-1-5-32-551,*S-1-5-32-550,*S-1-5-32-549,*S-1-5-32-544
+SeSystemProfilePrivilege = *S-1-5-80-3139157870-2983391045-3678747466-658725712-1809340420,*S-1-5-32-544
+SeSystemTimePrivilege = *S-1-5-32-549,*S-1-5-32-544,*S-1-5-19
+SeUndockPrivilege = *S-1-5-32-544
+SeEnableDelegationPrivilege = *S-1-5-32-544

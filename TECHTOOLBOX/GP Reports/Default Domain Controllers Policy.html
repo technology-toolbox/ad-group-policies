@@ -1385,7 +1385,7 @@ function showComponentProcessingDetails(srcElement) {
 </div><table class="title" >
 <tr><td colspan="2" class="gponame">Default Domain Controllers Policy</td></tr>
 <tr>
-    <td id="dtstamp">Data collected on: 5/14/2025 8:29:13 AM</td>
+    <td id="dtstamp">Data collected on: 12/2/2026 5:38:47 PM</td>
     <td><div id="objshowhide" tabindex="0" onclick="objshowhide_onClick();return false;"></div></td>
 </tr>
 </table>
@@ -1397,9 +1397,9 @@ function showComponentProcessingDetails(srcElement) {
 <tr><td scope="row">Domain</td><td>corp.technologytoolbox.com</td></tr>
 <tr><td scope="row">Owner</td><td>TECHTOOLBOX\Domain Admins</td></tr>
 <tr><td scope="row">Created</td><td>8/16/2006 7:19:18 AM</td></tr>
-<tr><td scope="row">Modified</td><td>5/6/2025 5:37:44 AM</td></tr>
-<tr><td scope="row">User Revisions</td><td>2 (AD), 2 (SYSVOL)</td></tr>
-<tr><td scope="row">Computer Revisions</td><td>64 (AD), 64 (SYSVOL)</td></tr>
+<tr><td scope="row">Modified</td><td>12/2/2026 5:37:56 PM</td></tr>
+<tr><td scope="row">User Revisions</td><td>3 (AD), 3 (SYSVOL)</td></tr>
+<tr><td scope="row">Computer Revisions</td><td>65 (AD), 65 (SYSVOL)</td></tr>
 <tr><td scope="row">Unique ID</td><td>{6ac1786c-016f-11d2-945f-00c04fb984f9}</td></tr>
 <tr><td scope="row">GPO Status</td><td>User settings disabled</td></tr>
 </table></div></div>
@@ -1438,78 +1438,31 @@ function showComponentProcessingDetails(srcElement) {
 <div class="container"><div class="he1h_expanded"><span class="sectionTitle" tabindex="0">Policies</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he1_expanded"><span class="sectionTitle" tabindex="0">Windows Settings</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he2"><span class="sectionTitle" tabindex="0">Security Settings</span><a class="expando" href="#"></a></div>
-        <div class="container"><div class="he3"><span class="sectionTitle" tabindex="0">Local Policies/Audit Policy</span><a class="expando" href="#"></a></div>
+        <div class="container"><div class="he3"><span class="sectionTitle" tabindex="0">Local Policies/User Rights Assignment</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Audit account logon events</td><td>Success</td></tr>
-<tr><td>Audit account management</td><td>Success</td></tr>
-<tr><td>Audit directory service access</td><td>Success</td></tr>
-<tr><td>Audit logon events</td><td>Success</td></tr>
-<tr><td>Audit object access</td><td>No auditing</td></tr>
-<tr><td>Audit policy change</td><td>Success</td></tr>
-<tr><td>Audit privilege use</td><td>No auditing</td></tr>
-<tr><td>Audit process tracking</td><td>No auditing</td></tr>
-<tr><td>Audit system events</td><td>Success</td></tr>
-</table>
-</div></div><div class="he3"><span class="sectionTitle" tabindex="0">Local Policies/User Rights Assignment</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i"><table class="info" >
-<tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Access this computer from the network</td><td>BUILTIN\Administrators, NT AUTHORITY\Authenticated Users, Everyone, NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS, BUILTIN\Pre-Windows 2000 Compatible Access</td></tr>
-<tr><td>Act as part of the operating system</td><td></td></tr>
+<tr><td>Access this computer from the network</td><td>BUILTIN\Administrators, NT AUTHORITY\Authenticated Users, NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS</td></tr>
 <tr><td>Add workstations to domain</td><td>NT AUTHORITY\Authenticated Users</td></tr>
-<tr><td>Adjust memory quotas for a process</td><td>BUILTIN\Administrators, NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE</td></tr>
-<tr><td>Allow log on locally</td><td>BUILTIN\Account Operators, BUILTIN\Administrators, BUILTIN\Backup Operators, BUILTIN\Server Operators, BUILTIN\Print Operators</td></tr>
-<tr><td>Back up files and directories</td><td>BUILTIN\Administrators, BUILTIN\Backup Operators, BUILTIN\Server Operators</td></tr>
-<tr><td>Bypass traverse checking</td><td>BUILTIN\Administrators, NT AUTHORITY\Authenticated Users, Everyone, BUILTIN\Pre-Windows 2000 Compatible Access</td></tr>
-<tr><td>Change the system time</td><td>BUILTIN\Administrators, BUILTIN\Server Operators</td></tr>
-<tr><td>Create a pagefile</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Create a token object</td><td></td></tr>
-<tr><td>Create permanent shared objects</td><td></td></tr>
-<tr><td>Debug programs</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Deny access to this computer from the network</td><td>TECHTOOLBOX\SUPPORT_388945a0</td></tr>
-<tr><td>Deny log on as a batch job</td><td></td></tr>
-<tr><td>Deny log on as a service</td><td></td></tr>
-<tr><td>Deny log on locally</td><td>TECHTOOLBOX\SUPPORT_388945a0</td></tr>
+<tr><td>Adjust memory quotas for a process</td><td>BUILTIN\Administrators, NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE</td></tr>
+<tr><td>Allow log on locally</td><td>BUILTIN\Administrators</td></tr>
+<tr><td>Back up files and directories</td><td>BUILTIN\Backup Operators, BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
+<tr><td>Bypass traverse checking</td><td>Window Manager\Window Manager Group, BUILTIN\Pre-Windows 2000 Compatible Access, BUILTIN\Administrators, NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\Authenticated Users, Everyone</td></tr>
+<tr><td>Change the system time</td><td>BUILTIN\Server Operators, BUILTIN\Administrators, NT AUTHORITY\LOCAL SERVICE</td></tr>
 <tr><td>Enable computer and user accounts to be trusted for delegation</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Force shutdown from a remote system</td><td>BUILTIN\Administrators, BUILTIN\Server Operators</td></tr>
-<tr><td>Generate security audits</td><td>NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE</td></tr>
-<tr><td>Increase scheduling priority</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Load and unload device drivers</td><td>BUILTIN\Print Operators, BUILTIN\Administrators</td></tr>
-<tr><td>Lock pages in memory</td><td></td></tr>
-<tr><td>Log on as a batch job</td><td>TECHTOOLBOX\SUPPORT_388945a0, NT AUTHORITY\LOCAL SERVICE, TECHTOOLBOX\IIS_WPG</td></tr>
-<tr><td>Log on as a service</td><td>NT AUTHORITY\NETWORK SERVICE</td></tr>
-<tr><td>Manage auditing and security log</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Modify firmware environment values</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Profile single process</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Profile system performance</td><td>BUILTIN\Administrators</td></tr>
+<tr><td>Generate security audits</td><td>NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE</td></tr>
+<tr><td>Increase scheduling priority</td><td>Window Manager\Window Manager Group, BUILTIN\Administrators</td></tr>
+<tr><td>Log on as a batch job</td><td>BUILTIN\Performance Log Users, BUILTIN\Backup Operators, BUILTIN\Administrators</td></tr>
+<tr><td>Profile system performance</td><td>NT SERVICE\WdiServiceHost, BUILTIN\Administrators</td></tr>
 <tr><td>Remove computer from docking station</td><td>BUILTIN\Administrators</td></tr>
-<tr><td>Replace a process level token</td><td>NT AUTHORITY\LOCAL SERVICE, NT AUTHORITY\NETWORK SERVICE</td></tr>
-<tr><td>Restore files and directories</td><td>BUILTIN\Administrators, BUILTIN\Backup Operators, BUILTIN\Server Operators</td></tr>
-<tr><td>Shut down the system</td><td>BUILTIN\Server Operators, BUILTIN\Print Operators, BUILTIN\Backup Operators, BUILTIN\Administrators, NT AUTHORITY\SYSTEM</td></tr>
-<tr><td>Synchronize directory service data</td><td></td></tr>
-<tr><td>Take ownership of files or other objects</td><td>BUILTIN\Administrators</td></tr>
+<tr><td>Replace a process level token</td><td>NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE</td></tr>
+<tr><td>Restore files and directories</td><td>BUILTIN\Backup Operators, BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
+<tr><td>Shut down the system</td><td>BUILTIN\Backup Operators, BUILTIN\Print Operators, BUILTIN\Server Operators, BUILTIN\Administrators</td></tr>
 </table>
 </div></div><div class="he3"><span class="sectionTitle" tabindex="0">Local Policies/Security Options</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4h"><span class="sectionTitle" tabindex="0">Domain Controller</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
 <tr><td>Domain controller: LDAP server signing requirements</td><td>Require signing</td></tr>
-</table>
-</div></div><div class="he4h"><span class="sectionTitle" tabindex="0">Domain Member</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i"><table class="info" >
-<tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Domain member: Digitally encrypt or sign secure channel data (always)</td><td>Enabled</td></tr>
-</table>
-</div></div><div class="he4h"><span class="sectionTitle" tabindex="0">Microsoft Network Server</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i"><table class="info" >
-<tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Microsoft network server: Digitally sign communications (always)</td><td>Enabled</td></tr>
-<tr><td>Microsoft network server: Digitally sign communications (if client agrees)</td><td>Enabled</td></tr>
-</table>
-</div></div><div class="he4h"><span class="sectionTitle" tabindex="0">Network Security</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i"><table class="info" >
-<tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Network security: LAN Manager authentication level</td><td>Send NTLM response only</td></tr>
 </table>
 </div></div></div></div></div></div></div>
 <div class="filler"></div>

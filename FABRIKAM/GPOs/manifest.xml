@@ -84,8 +84,8 @@
     <GPODomain><![CDATA[corp.fabrikam.com]]></GPODomain>
     <GPODomainGuid><![CDATA[{392217a3-8119-47ee-ae41-50b8a7144a3c}]]></GPODomainGuid>
     <GPODomainController><![CDATA[FAB-DC09.corp.fabrikam.com]]></GPODomainController>
-    <BackupTime><![CDATA[2026-12-01T18:09:45]]></BackupTime>
-    <ID><![CDATA[{13A7200D-9F03-4638-8281-971D54DC1F54}]]></ID>
+    <BackupTime><![CDATA[2026-12-03T12:32:51]]></BackupTime>
+    <ID><![CDATA[{F109AD05-B1EC-44F1-9D1A-A05873253B09}]]></ID>
     <Comment><![CDATA[]]></Comment>
     <GPODisplayName><![CDATA[Domain Security]]></GPODisplayName>
   </BackupInst>
@@ -274,8 +274,8 @@
     <GPODomain><![CDATA[corp.fabrikam.com]]></GPODomain>
     <GPODomainGuid><![CDATA[{392217a3-8119-47ee-ae41-50b8a7144a3c}]]></GPODomainGuid>
     <GPODomainController><![CDATA[FAB-DC09.corp.fabrikam.com]]></GPODomainController>
-    <BackupTime><![CDATA[2026-12-01T18:09:41]]></BackupTime>
-    <ID><![CDATA[{68132931-6E3C-48F6-9A8D-91B60ABA7F72}]]></ID>
+    <BackupTime><![CDATA[2026-12-03T12:32:20]]></BackupTime>
+    <ID><![CDATA[{A123B242-A0A3-469A-9F58-85D451CD0EE1}]]></ID>
     <Comment><![CDATA[]]></Comment>
     <GPODisplayName><![CDATA[Default Domain Policy]]></GPODisplayName>
   </BackupInst>

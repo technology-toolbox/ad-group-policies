@@ -1385,7 +1385,7 @@ function showComponentProcessingDetails(srcElement) {
 </div><table class="title" >
 <tr><td colspan="2" class="gponame">Remote Desktop Policy</td></tr>
 <tr>
-    <td id="dtstamp">Data collected on: 5/14/2025 8:35:45 AM</td>
+    <td id="dtstamp">Data collected on: 12/2/2026 5:32:05 PM</td>
     <td><div id="objshowhide" tabindex="0" onclick="objshowhide_onClick();return false;"></div></td>
 </tr>
 </table>
@@ -1397,9 +1397,9 @@ function showComponentProcessingDetails(srcElement) {
 <tr><td scope="row">Domain</td><td>extranet.technologytoolbox.com</td></tr>
 <tr><td scope="row">Owner</td><td>EXTRANET\Domain Admins</td></tr>
 <tr><td scope="row">Created</td><td>10/13/2013 8:07:14 AM</td></tr>
-<tr><td scope="row">Modified</td><td>5/6/2025 5:56:36 AM</td></tr>
-<tr><td scope="row">User Revisions</td><td>1 (AD), 1 (SYSVOL)</td></tr>
-<tr><td scope="row">Computer Revisions</td><td>6 (AD), 6 (SYSVOL)</td></tr>
+<tr><td scope="row">Modified</td><td>12/2/2026 5:31:34 PM</td></tr>
+<tr><td scope="row">User Revisions</td><td>2 (AD), 2 (SYSVOL)</td></tr>
+<tr><td scope="row">Computer Revisions</td><td>7 (AD), 7 (SYSVOL)</td></tr>
 <tr><td scope="row">Unique ID</td><td>{4a647fe3-f844-443b-b50c-6c98f14f404d}</td></tr>
 <tr><td scope="row">GPO Status</td><td>User settings disabled</td></tr>
 </table></div></div>
@@ -1443,7 +1443,7 @@ function showComponentProcessingDetails(srcElement) {
     <div class="container">
 <div class="he4i"><table class="info" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th></tr>
-<tr><td>Policy version</td><td>2.10</td></tr>
+<tr><td>Policy version</td><td>2.22</td></tr>
 <tr><td>Disable stateful FTP</td><td>Not Configured</td></tr>
 <tr><td>Disable stateful PPTP</td><td>Not Configured</td></tr>
 <tr><td>IPsec exempt</td><td>Not Configured</td></tr>
@@ -1456,9 +1456,10 @@ function showComponentProcessingDetails(srcElement) {
     <div class="container">
 <div class="he4i"><table class="info" >
 <tr><th scope="col">Name</th><th scope="col">Description</th></tr>
-<tr><td>Remote Desktop (TCP-In)</td><td>Inbound rule for the Remote Desktop service to allow RDP traffic. [TCP 3389]</td></tr>
-<tr><td colspan="2"><table class="subtable" ><tr><td>Enabled</td><td>True</td></tr>
-<tr><td>Program</td><td>System</td></tr>
+<tr><td>Remote Desktop - User Mode (TCP-In)</td><td>Inbound rule for the Remote Desktop service to allow RDP traffic. [TCP 3389]</td></tr>
+<tr><td colspan="2"><table class="subtable" ><tr><td>This rule might contain some elements that cannot be interpreted by the current version of GPMC reporting module</td><td></td></tr>
+<tr><td>Enabled</td><td>True</td></tr>
+<tr><td>Program</td><td>%SystemRoot%\system32\svchost.exe</td></tr>
 <tr><td>Action</td><td>Allow</td></tr>
 <tr><td>Security</td><td>Require authentication</td></tr>
 <tr><td>Authorized computers</td><td></td></tr>
@@ -1471,53 +1472,20 @@ function showComponentProcessingDetails(srcElement) {
 <tr><td>Remote scope</td><td>Any</td></tr>
 <tr><td>Profile</td><td>All</td></tr>
 <tr><td>Network interface type</td><td>All</td></tr>
-<tr><td>Service</td><td>All programs and services</td></tr>
+<tr><td>Service</td><td>termservice</td></tr>
 <tr><td>Allow edge traversal</td><td>False</td></tr>
 <tr><td>Group</td><td>Remote Desktop</td></tr>
-</table></td></tr><tr><td>Remote Desktop - User Mode (TCP-In)</td><td>Inbound rule for the Remote Desktop service to allow RDP traffic. [TCP 3389]</td></tr>
-<tr><td colspan="2"><table class="subtable" ><tr><td>This rule might contain some elements that cannot be interpreted by the current version of GPMC reporting module</td><td></td></tr>
-<tr><td>Enabled</td><td>True</td></tr>
-<tr><td>Program</td><td>%SystemRoot%\system32\svchost.exe</td></tr>
-<tr><td>Action</td><td>Allow</td></tr>
-<tr><td>Security</td><td>Require authentication</td></tr>
-<tr><td>Authorized computers</td><td></td></tr>
-<tr><td>Authorized users</td><td></td></tr>
-<tr><td>Protocol</td><td>6</td></tr>
-<tr><td>Local port</td><td>3389</td></tr>
-<tr><td>Remote port</td><td>Any</td></tr>
-<tr><td>ICMP settings</td><td>Any</td></tr>
-<tr><td>Local scope</td><td>Any</td></tr>
-<tr><td>Remote scope</td><td>Any</td></tr>
-<tr><td>Profile</td><td>All</td></tr>
-<tr><td>Network interface type</td><td>All</td></tr>
-<tr><td>Service</td><td>All programs and services</td></tr>
-<tr><td>Allow edge traversal</td><td>False</td></tr>
-<tr><td>Group</td><td></td></tr>
-</table></td></tr><tr><td>Remote Desktop - User Mode (UDP-In)</td><td>Inbound rule for the Remote Desktop service to allow RDP traffic. [UDP 3389]</td></tr>
-<tr><td colspan="2"><table class="subtable" ><tr><td>This rule might contain some elements that cannot be interpreted by the current version of GPMC reporting module</td><td></td></tr>
-<tr><td>Enabled</td><td>True</td></tr>
-<tr><td>Program</td><td>%SystemRoot%\system32\svchost.exe</td></tr>
-<tr><td>Action</td><td>Allow</td></tr>
-<tr><td>Security</td><td>Require authentication</td></tr>
-<tr><td>Authorized computers</td><td></td></tr>
-<tr><td>Authorized users</td><td></td></tr>
-<tr><td>Protocol</td><td>17</td></tr>
-<tr><td>Local port</td><td>3389</td></tr>
-<tr><td>Remote port</td><td>Any</td></tr>
-<tr><td>ICMP settings</td><td>Any</td></tr>
-<tr><td>Local scope</td><td>Any</td></tr>
-<tr><td>Remote scope</td><td>Any</td></tr>
-<tr><td>Profile</td><td>All</td></tr>
-<tr><td>Network interface type</td><td>All</td></tr>
-<tr><td>Service</td><td>All programs and services</td></tr>
-<tr><td>Allow edge traversal</td><td>False</td></tr>
-<tr><td>Group</td><td></td></tr>
 </table></td></tr></table>
 </div></div><div class="he4"><span class="sectionTitle" tabindex="0">Connection Security Settings</span><a class="expando" href="#"></a></div>
     <div class="container">
 </div></div></div></div><div class="filler"></div>
 <div class="he1"><span class="sectionTitle" tabindex="0">Administrative Templates</span><a class="expando" href="#"></a></div>
-<div class="container"><div class="he4i">Policy definitions (ADMX files) retrieved from the local computer.</div><div class="he3"><span class="sectionTitle" tabindex="0">Windows Components/Remote Desktop Services/Remote Desktop Session Host/Connections</span><a class="expando" href="#"></a></div>
+<div class="container"><div class="he4i">Policy definitions (ADMX files) retrieved from the central store.</div><div class="he3"><span class="sectionTitle" tabindex="0">Windows Components/Remote Desktop Services/Remote Desktop Connection Client</span><a class="expando" href="#"></a></div>
+<div class="container"><div class="he4i"><table class="info3" >
+<tr><th scope="col">Policy</th><th scope="col">Setting</th><th scope="col">Comment</th></tr>
+<tr><td><span class="explainlink" tabindex="0" onkeypress="javascript:showExplainText(this); return false;" onclick="javascript:showExplainText(this); return false;" gpmc_settingName="Do not allow passwords to be saved" gpmc_settingPath="Computer Configuration/Administrative Templates/Windows Components/Remote Desktop Services/Remote Desktop Connection Client" gpmc_settingDescription="Controls whether passwords can be saved on this computer from Remote Desktop Connection.&lt;br/&gt;&lt;br/&gt;If you enable this setting the password saving checkbox in Remote Desktop Connection will be disabled and users will no longer be able to save passwords. When a user opens an RDP file using Remote Desktop Connection and saves his settings, any password that previously existed in the RDP file will be deleted.&lt;br/&gt;&lt;br/&gt;If you disable this setting or leave it not configured, the user will be able to save passwords using Remote Desktop Connection." gpmc_supported="At least Windows Server 2003 operating systems with SP1 or Windows XP Professional with SP2">Do not allow passwords to be saved</span></td><td>Enabled</td><td></td></tr>
+</table>
+</div></div><div class="he3"><span class="sectionTitle" tabindex="0">Windows Components/Remote Desktop Services/Remote Desktop Session Host/Connections</span><a class="expando" href="#"></a></div>
 <div class="container"><div class="he4i"><table class="info3" >
 <tr><th scope="col">Policy</th><th scope="col">Setting</th><th scope="col">Comment</th></tr>
 <tr><td><span class="explainlink" tabindex="0" onkeypress="javascript:showExplainText(this); return false;" onclick="javascript:showExplainText(this); return false;" gpmc_settingName="Allow users to connect remotely by using Remote Desktop Services" gpmc_settingPath="Computer Configuration/Administrative Templates/Windows Components/Remote Desktop Services/Remote Desktop Session Host/Connections" gpmc_settingDescription="This policy setting allows you to configure remote access to computers by using Remote Desktop Services.&lt;br/&gt;&lt;br/&gt;If you enable this policy setting, users who are members of the Remote Desktop Users group on the target computer can connect remotely to the target computer by using Remote Desktop Services.&lt;br/&gt;&lt;br/&gt;If you disable this policy setting, users cannot connect remotely to the target computer by using Remote Desktop Services. The target computer will maintain any current connections, but will not accept any new incoming connections.&lt;br/&gt;&lt;br/&gt;If you do not configure this policy setting, Remote Desktop Services uses the Remote Desktop setting on the target computer to determine whether the remote connection is allowed. This setting is found on the Remote tab in the System properties sheet. By default, remote connections are not allowed. &lt;br/&gt;&lt;br/&gt;Note: You can limit which clients are able to connect remotely by using Remote Desktop Services by configuring the policy setting at Computer Configuration\Administrative Templates\Windows Components\Remote Desktop Services\Remote Desktop Session Host\Security\Require user authentication for remote connections by using Network Level Authentication. &lt;br/&gt;&lt;br/&gt;You can limit the number of users who can connect simultaneously by configuring the policy setting at Computer Configuration\Administrative Templates\Windows Components\Remote Desktop Services\Remote Desktop Session Host\Connections\Limit number of connections, or by configuring the policy setting Maximum Connections by using the Remote Desktop Session Host WMI Provider.&lt;br/&gt;" gpmc_supported="At least Windows Server 2003 operating systems or Windows XP Professional">Allow users to connect remotely by using Remote Desktop Services</span></td><td>Enabled</td><td></td></tr>

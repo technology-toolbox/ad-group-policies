@@ -1,7 +1,0 @@
-[Unicode]
-Unicode=yes
-[Version]
-signature="$CHICAGO$"
-Revision=1
-[Registry Values]
-MACHINE\System\CurrentControlSet\Services\LDAP\LDAPClientIntegrity=4,2
